@@ -28,10 +28,10 @@
     "core-js@3.51.0": true
   },
   "dependencies": {
-    "@sequencemedia/react-redux-render": "2.4.215",
-    "@sequencemedia/react-render": "2.4.215",
-    "@sequencemedia/react-router-redux-render": "2.5.223",
-    "@sequencemedia/react-router-render": "2.5.223",
+    "@sequencemedia/react-redux-render": "2.4.216",
+    "@sequencemedia/react-render": "2.4.216",
+    "@sequencemedia/react-router-redux-render": "2.5.224",
+    "@sequencemedia/react-router-render": "2.5.224",
     "debug": "^4.4.3"
   },
   "devDependencies": {
