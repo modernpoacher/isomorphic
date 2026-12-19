@@ -28,10 +28,10 @@
     "core-js@3.51.0": true
   },
   "dependencies": {
-    "@sequencemedia/react-redux-render": "2.4.228",
-    "@sequencemedia/react-render": "2.4.228",
-    "@sequencemedia/react-router-redux-render": "2.5.236",
-    "@sequencemedia/react-router-render": "2.5.236",
+    "@sequencemedia/react-redux-render": "2.4.229",
+    "@sequencemedia/react-render": "2.4.229",
+    "@sequencemedia/react-router-redux-render": "2.5.237",
+    "@sequencemedia/react-router-render": "2.5.237",
     "debug": "^4.4.3"
   },
   "devDependencies": {
@@ -42,7 +42,7 @@
     "@babel/register": "7.29.7",
     "@sequencemedia/eslint-config-standard": "0.4.16",
     "chai": "^6.3.0",
-    "core-js": "^3.51.0",
+    "core-js": "^3.52.0",
     "cross-env": "^10.1.0",
     "eslint": "10.17.0",
     "husky": "^9.1.7",
